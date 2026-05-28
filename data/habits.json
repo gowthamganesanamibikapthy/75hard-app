@@ -1,0 +1,25 @@
+[
+  {"id": 1, "name": "Daily Gratitude Entry", "category": "Emotional", "type": "daily"},
+  {"id": 2, "name": "Emotional Check-In", "category": "Emotional", "type": "daily"},
+  {"id": 3, "name": "Daily Affirmations", "category": "Emotional", "type": "daily"},
+  {"id": 4, "name": "Connection Habit Call or Text", "category": "Emotional", "type": "daily"},
+  {"id": 5, "name": "No-Phone Meal", "category": "Emotional", "type": "daily"},
+  {"id": 6, "name": "Self-Compassion Practice", "category": "Emotional", "type": "daily"},
+  {"id": 7, "name": "Evening Reflection", "category": "Emotional", "type": "daily"},
+
+  {"id": 8, "name": "45-Minute Workout", "category": "Physical", "type": "timed"},
+  {"id": 9, "name": "Outdoor Walk 20 Minutes", "category": "Physical", "type": "daily"},
+  {"id": 10, "name": "Hydration Target", "category": "Physical", "type": "numeric"},
+  {"id": 11, "name": "Daily Stretching 10 Minutes", "category": "Physical", "type": "daily"},
+  {"id": 12, "name": "Strength Training Sessions", "category": "Physical", "type": "weekly"},
+  {"id": 13, "name": "Sleep 7-9 Hours", "category": "Physical", "type": "daily"},
+  {"id": 14, "name": "No Junk Food / No Cheat Meals", "category": "Physical", "type": "daily"},
+
+  {"id": 15, "name": "Read 10 Pages Non-Fiction", "category": "Mental", "type": "daily"},
+  {"id": 16, "name": "Daily Journaling", "category": "Mental", "type": "daily"},
+  {"id": 17, "name": "Skill Practice 20 Minutes", "category": "Mental", "type": "daily"},
+  {"id": 18, "name": "Meditation 10 Minutes", "category": "Mental", "type": "daily"},
+  {"id": 19, "name": "Plan Tomorrow (Daily Planning)", "category": "Mental", "type": "daily"},
+  {"id": 20, "name": "Digital Detox Hour", "category": "Mental", "type": "daily"},
+  {"id": 21, "name": "Weekly Review", "category": "Mental", "type": "weekly"}
+]
